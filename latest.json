@@ -1,0 +1,9 @@
+{
+  "version": "1.7.0",
+  "min_game_version": "0.115.0",
+  "notes": "- The mod can now update itself\n- Damage numbers next to each enemy, showing whether you can kill it this turn\n- New look for the menu, saved runs and backups",
+  "dll": "ChapterPicker-1.7.0.dll",
+  "dll_sha256": "4db13796d83142f621a31ae3d22a3957c568c5e9edd4ca80901d512251ffb26a",
+  "json": "ChapterPicker-1.7.0.json",
+  "json_sha256": "1ae7de20a12399e87078b698590834b6473543a0bc7dc9781f033b4ab4b6aab3"
+}
