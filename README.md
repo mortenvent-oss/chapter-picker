@@ -16,4 +16,4 @@ A mod for Slay the Spire 2 (game version 0.115.0 or newer).
 
 ## Updates
 
-When a newer version is out, an "Update ready" button appears under "Pick unlocks (F8)" on the main menu. Nothing is installed until you press it. At startup the mod reads `latest.json` from this page, and sends nothing about you or your game.
+When a newer version is out, an "Update ready" button appears under "Pick unlocks (F8)" on the main menu. Nothing is installed until you press it. From version 1.8 the new version takes over right away, without restarting the game. At startup the mod reads `latest.json` from this page, and sends nothing about you or your game.
