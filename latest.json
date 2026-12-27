@@ -1,9 +1,9 @@
 {
-  "version": "1.8.1",
+  "version": "1.8.2",
   "min_game_version": "0.115.0",
-  "notes": "- The F8 menu shows which version you have\n- New \"Check for updates\" button in the F8 menu",
-  "dll": "ChapterPicker-1.8.1.dll",
-  "dll_sha256": "0bd68218b87f69605ba72ae39257f55d91734447f85d88b1f1fd31dc5528c2d1",
-  "json": "ChapterPicker-1.8.1.json",
-  "json_sha256": "a17e42c44a35e07a8aab792d1bd5d8abcef0219a2a49b84cd30363f1d4c6d94b"
+  "notes": "- Looks for updates by itself when you come back to the main menu, and every 10 minutes while it is open",
+  "dll": "ChapterPicker-1.8.2.dll",
+  "dll_sha256": "f43c3782368885215996c905e92bc4508f3745a671d638f4656e6794a4fdb558",
+  "json": "ChapterPicker-1.8.2.json",
+  "json_sha256": "fc805f881fe14475f9c9ddb03fe33a66626a5633693b2d3c1f7816ae4d756b8c"
 }
