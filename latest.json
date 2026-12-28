@@ -1,9 +1,9 @@
 {
-  "version": "1.8.2",
+  "version": "1.9.0",
   "min_game_version": "0.115.0",
-  "notes": "- Looks for updates by itself when you come back to the main menu, and every 10 minutes while it is open",
-  "dll": "ChapterPicker-1.8.2.dll",
-  "dll_sha256": "f43c3782368885215996c905e92bc4508f3745a671d638f4656e6794a4fdb558",
-  "json": "ChapterPicker-1.8.2.json",
-  "json_sha256": "fc805f881fe14475f9c9ddb03fe33a66626a5633693b2d3c1f7816ae4d756b8c"
+  "notes": "The damage numbers in a fight now show:\n- Gold: your cards\n- Pink: what your potions add\n- Blue: what orbs, poison, powers and relics add when your turn ends",
+  "dll": "ChapterPicker-1.9.0.dll",
+  "dll_sha256": "2bc8a357d56099a95870763d0da955cee0b90fa8109c2a67cf9133b4797e998f",
+  "json": "ChapterPicker-1.9.0.json",
+  "json_sha256": "078112d4a5ec41268c3d1a8d22255a8a1b0366daa57424f514acb58a516a4fd4"
 }
