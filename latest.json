@@ -1,9 +1,9 @@
 {
-  "version": "1.11.0",
+  "version": "1.12.0",
   "min_game_version": "0.115.0",
-  "notes": "- Pick your own key for the menu, in the new Settings tab\n- Open the menu during a run, to copy it or change settings\n- Damage numbers and updates moved to Settings",
-  "dll": "ChapterPicker-1.11.0.dll",
-  "dll_sha256": "cdc789495de3a484833ee122cf703149c24595c9cfb10febb80bbf00801b6d52",
-  "json": "ChapterPicker-1.11.0.json",
-  "json_sha256": "0e5f4bb9b21450cfbea77623f50d69b435b810f8be900fbc4ad88af88a77149e"
+  "notes": "- Co-op: watch a teammate's game in a small window, from the new Watch tab during a run\n- They are asked first, and can always see who is watching\n- You, your teammate and the host all need this version",
+  "dll": "ChapterPicker-1.12.0.dll",
+  "dll_sha256": "7f4d8bab2ad0c5c76b854cf60a174c8d290a9324ac4f3d06f41d111e12ccc199",
+  "json": "ChapterPicker-1.12.0.json",
+  "json_sha256": "4753a6ad32f2c0e297d211cb8e14f0754127ac74cd5c30f49f5977f801def0f0"
 }
