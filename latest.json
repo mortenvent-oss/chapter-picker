@@ -1,9 +1,9 @@
 {
-  "version": "1.12.0",
+  "version": "1.13.0",
   "min_game_version": "0.115.0",
-  "notes": "- Co-op: watch a teammate's game in a small window, from the new Watch tab during a run\n- They are asked first, and can always see who is watching\n- You, your teammate and the host all need this version",
-  "dll": "ChapterPicker-1.12.0.dll",
-  "dll_sha256": "7f4d8bab2ad0c5c76b854cf60a174c8d290a9324ac4f3d06f41d111e12ccc199",
-  "json": "ChapterPicker-1.12.0.json",
-  "json_sha256": "4753a6ad32f2c0e297d211cb8e14f0754127ac74cd5c30f49f5977f801def0f0"
+  "notes": "- Co-op: see a teammate's whole hand live, with their damage and what you can kill together\n- Watch button next to each teammate, full screen, and several windows at once\n- Click a card, enemy or potion to point at it on their screen\n- Shift+F8 shows and hides the windows",
+  "dll": "ChapterPicker-1.13.0.dll",
+  "dll_sha256": "7f9413d7d03326e1dfc404d8de34076bc592bfb706e24b53e2e9154f72eb1c97",
+  "json": "ChapterPicker-1.13.0.json",
+  "json_sha256": "66cb947ee8e48fcf28198807264462a5575b1edf9c2ccd1c662e939e48f135ca"
 }

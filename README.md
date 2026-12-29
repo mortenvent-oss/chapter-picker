@@ -5,7 +5,7 @@ A mod for Slay the Spire 2 (game version 0.115.0 or newer).
 - Pick exactly which timeline chapters to unlock or lock, and see how each one is normally unlocked
 - See next to each enemy how much damage your hand can do this turn, and whether it kills. Potions and end-of-turn damage (orbs, poison, powers, relics) have their own colours
 - Keep several saved runs, make copies of a run, restore backups, and move progress between computers
-- In co-op, watch a teammate's game in a small window while you play
+- In co-op, see a teammate's whole hand live while you play, what you can kill together, and point at things on their screen
 - Stops the game from losing modded saves at startup
 
 ## Install
@@ -17,9 +17,13 @@ A mod for Slay the Spire 2 (game version 0.115.0 or newer).
 
 ## Watching a teammate
 
-In a co-op run, open the menu, go to Watch and pick a teammate. You, your teammate and the host all need version 1.12 or newer.
+In a co-op run, press Watch next to a teammate's portrait, or open the menu and go to Watch. Shift+F8 shows and hides the windows. You can change that key under Settings.
 
-They are asked first, and see a bar with your name and a Stop button for as long as you watch. Under Settings, "Who can watch your game" can be set to ask first (the default), always allow teammates, or nobody. Only the game's own picture is sent, never the rest of the screen and no sound. It goes through the game's own co-op connection, so the host's game passes it along.
+- **Cards** shows their hand, energy, potions, orbs and damage. Your own game already keeps track of all this in co-op, so nothing is streamed and it works even if they don't have the mod.
+- **Screen** shows a picture of their whole game, a few times a second and without sound. They are asked first. You, your teammate and the host all need the mod.
+- **Pointing:** click a card, enemy, potion or a spot in the picture, and a ring with your name shows up there on their screen. You and your teammate need version 1.13 or newer, the host 1.12 or newer.
+
+Whoever is being watched sees a bar with the watcher's name and a Stop button, as long as they and the host have the mod. Under Settings, "Who can watch your game" can be set to ask first (the default), always allow teammates, or nobody. "Ask me first" covers the picture of your screen. Teammates can open your cards without asking unless you pick Nobody. That choice only reaches them if the host has the mod too.
 
 ## Updates
 
