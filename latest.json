@@ -1,9 +1,9 @@
 {
-  "version": "1.15.0",
+  "version": "1.15.1",
   "min_game_version": "0.115.0",
-  "notes": "- Draw odds: in a fight, hover your draw pile to see how likely each card is to come up next turn\n- Map route planner: hover the map to plan a route and see the elites, shops and campfires on it\n- In co-op you can see each other's planned routes, each in its own colour",
-  "dll": "ChapterPicker-1.15.0.dll",
-  "dll_sha256": "e32906694c7055d4c692ad04ffd95d6b7435383970be46b0516611e29e867ede",
-  "json": "ChapterPicker-1.15.0.json",
-  "json_sha256": "106a9b105f1c3c22cacd632f2a310c97bb54d9d7db753734ebe17c21a7cf0ae0"
+  "notes": "- Fixed the route planner not working on the map\n- Watching: no more hang on \"Waiting for the picture\" - if a teammate's screen can't come through (often because they're on an older version), it now shows their cards and says so\n- A teammate with no name now shows as \"Your teammate\"",
+  "dll": "ChapterPicker-1.15.1.dll",
+  "dll_sha256": "824c9f25cae54ee6993749e845729374d0545d3b85254de69cda50d8dd097de1",
+  "json": "ChapterPicker-1.15.1.json",
+  "json_sha256": "7a5498c63b5cf6c992f3dfd6a267829a0617121a19fe136f5f537c050dc59be8"
 }
