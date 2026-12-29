@@ -4,7 +4,7 @@ A mod for Slay the Spire 2 (game version 0.115.0 or newer).
 
 - Pick exactly which timeline chapters to unlock or lock, and see how each one is normally unlocked
 - See next to each enemy how much damage your hand can do this turn, and whether it kills. Potions and end-of-turn damage (orbs, poison, powers, relics) have their own colours
-- Keep several saved runs, restore backups, and move progress between computers
+- Keep several saved runs, make copies of a run, restore backups, and move progress between computers
 - Stops the game from losing modded saves at startup
 
 ## Install

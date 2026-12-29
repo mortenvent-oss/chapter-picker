@@ -1,9 +1,9 @@
 {
-  "version": "1.9.0",
+  "version": "1.10.0",
   "min_game_version": "0.115.0",
-  "notes": "The damage numbers in a fight now show:\n- Gold: your cards\n- Pink: what your potions add\n- Blue: what orbs, poison, powers and relics add when your turn ends",
-  "dll": "ChapterPicker-1.9.0.dll",
-  "dll_sha256": "2bc8a357d56099a95870763d0da955cee0b90fa8109c2a67cf9133b4797e998f",
-  "json": "ChapterPicker-1.9.0.json",
-  "json_sha256": "078112d4a5ec41268c3d1a8d22255a8a1b0366daa57424f514acb58a516a4fd4"
+  "notes": "- Make copies of a run: F8, Saved runs, Copy",
+  "dll": "ChapterPicker-1.10.0.dll",
+  "dll_sha256": "8847d62f478de4b30d2f3cc49893b5ed4aa4642a08686498199f8cca3c32ea43",
+  "json": "ChapterPicker-1.10.0.json",
+  "json_sha256": "ffe1451e9acbef27d45e12e7b19a0fe432c4de7509269e9a49dbf7da74cce90a"
 }
