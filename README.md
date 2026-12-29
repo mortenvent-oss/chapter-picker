@@ -12,7 +12,7 @@ A mod for Slay the Spire 2 (game version 0.115.0 or newer).
 1. Close the game.
 2. Download [ChapterPicker.zip](https://github.com/mortenvent-oss/chapter-picker/raw/main/ChapterPicker.zip) and unzip it into the `mods` folder next to the game's exe. You should end up with `mods/ChapterPicker/ChapterPicker.dll`.
 3. If you have an older `SafeSaves` folder in `mods`, delete it. It is built in now.
-4. Start the game and press F8 on the main menu.
+4. Start the game and press F8 on the main menu. You can change the key under Settings. F8 also works during a run, with saved runs and settings only.
 
 ## Updates
 

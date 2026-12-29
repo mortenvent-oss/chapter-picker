@@ -1,9 +1,9 @@
 {
-  "version": "1.10.0",
+  "version": "1.11.0",
   "min_game_version": "0.115.0",
-  "notes": "- Make copies of a run: F8, Saved runs, Copy",
-  "dll": "ChapterPicker-1.10.0.dll",
-  "dll_sha256": "8847d62f478de4b30d2f3cc49893b5ed4aa4642a08686498199f8cca3c32ea43",
-  "json": "ChapterPicker-1.10.0.json",
-  "json_sha256": "ffe1451e9acbef27d45e12e7b19a0fe432c4de7509269e9a49dbf7da74cce90a"
+  "notes": "- Pick your own key for the menu, in the new Settings tab\n- Open the menu during a run, to copy it or change settings\n- Damage numbers and updates moved to Settings",
+  "dll": "ChapterPicker-1.11.0.dll",
+  "dll_sha256": "cdc789495de3a484833ee122cf703149c24595c9cfb10febb80bbf00801b6d52",
+  "json": "ChapterPicker-1.11.0.json",
+  "json_sha256": "0e5f4bb9b21450cfbea77623f50d69b435b810f8be900fbc4ad88af88a77149e"
 }
