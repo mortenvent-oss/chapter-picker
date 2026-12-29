@@ -1,9 +1,9 @@
 {
-  "version": "1.14.0",
+  "version": "1.15.0",
   "min_game_version": "0.115.0",
-  "notes": "- Co-op: Watch shows your teammate's whole game screen live, much smoother than before, with their mouse\n- Says which version of the mod a teammate has when it's too old, and starts by itself once they've updated\n- New versions show up right away instead of minutes later",
-  "dll": "ChapterPicker-1.14.0.dll",
-  "dll_sha256": "66ff3b6dd0878e4a46374719158bdbfc228b05146338fda4e8df82c8abf1646c",
-  "json": "ChapterPicker-1.14.0.json",
-  "json_sha256": "37386a79d89ce758526a16c66dddec569b43f312aeda91a423852a890ba8e05d"
+  "notes": "- Draw odds: in a fight, hover your draw pile to see how likely each card is to come up next turn\n- Map route planner: hover the map to plan a route and see the elites, shops and campfires on it\n- In co-op you can see each other's planned routes, each in its own colour",
+  "dll": "ChapterPicker-1.15.0.dll",
+  "dll_sha256": "e32906694c7055d4c692ad04ffd95d6b7435383970be46b0516611e29e867ede",
+  "json": "ChapterPicker-1.15.0.json",
+  "json_sha256": "106a9b105f1c3c22cacd632f2a310c97bb54d9d7db753734ebe17c21a7cf0ae0"
 }

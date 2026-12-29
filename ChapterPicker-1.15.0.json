@@ -1,0 +1,12 @@
+{
+  "id": "ChapterPicker",
+  "name": "Chapter Picker",
+  "author": "lauge",
+  "description": "Pick exactly which timeline chapters to unlock or lock, move progress between computers, keep several saved runs, restore backups, stop the game from losing saves at startup, and see next to each enemy how much damage your hand can do this turn. Open it from the main menu or the Timeline screen, or press F8.",
+  "version": "v1.15.0",
+  "min_game_version": "0.115.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}

@@ -3,6 +3,8 @@
 A mod for Slay the Spire 2 (game version 0.115.0 or newer).
 
 - Pick exactly which timeline chapters to unlock or lock, and see how each one is normally unlocked
+- Hover your draw pile in a fight to see the chance of drawing each card next turn
+- Plan a route on the map and see the elites, shops and campfires on it; in co-op, see each other's routes
 - See next to each enemy how much damage your hand can do this turn, and whether it kills. Potions and end-of-turn damage (orbs, poison, powers, relics) have their own colours
 - Keep several saved runs, make copies of a run, restore backups, and move progress between computers
 - In co-op, watch a teammate's game screen live while you play, see their hand and what you can kill together, and point at things on their screen
@@ -24,6 +26,12 @@ In a co-op run, press Watch next to a teammate's portrait, or open the menu and 
 - **Pointing:** click a card, enemy, potion or a spot in the picture, and a ring with your name shows up there on their screen. You and your teammate need version 1.13 or newer, the host 1.12 or newer.
 
 Whoever is being watched sees a bar with the watcher's name and a Stop button, as long as they and the host have the mod. Under Settings, "Who can watch your game" can be set to ask first (the default), always allow teammates, or nobody. "Ask me first" covers the picture of your screen. Teammates can open your cards without asking unless you pick Nobody. That choice only reaches them if the host has the mod too.
+
+## Draw odds and the map
+
+In a fight, hover your draw pile to see a short list of how likely each card is to come up in your next draw. Turn it off under Settings.
+
+On the act map, hover any room to plan a route to it; a line is drawn and a bar shows how many elites, shops, campfires and so on are on the way. Press **Pin route** to keep it and, in a co-op run, share it with your teammates, who see it in their own colour. **Clear** removes it.
 
 ## Updates
 
