@@ -1,9 +1,9 @@
 {
-  "version": "1.17.0",
+  "version": "1.17.1",
   "min_game_version": "0.115.0",
-  "notes": "Optional teammate control for all hosts. Update alone keeps your current permissions. After installing, choose Update and allow only if you want every co-op host to play your cards and end turns across runs.",
-  "dll": "ChapterPicker-1.17.0.dll",
-  "dll_sha256": "b203836d6f9b7a0172a948de8ef72d834b48a75f78e0524a204c29da74f94959",
-  "json": "ChapterPicker-1.17.0.json",
-  "json_sha256": "e3ebb0c5ed0290f268762097edb3dae544bd11b8d76cedfbd088e685ab776e79"
+  "notes": "Main-menu update shortcuts and clearer teammate action notices. Full details on GitHub.",
+  "dll": "ChapterPicker-1.17.1.dll",
+  "dll_sha256": "741ac1dd2c04eb218b88b605147c1502f87419e18bc690981c31e020c259573a",
+  "json": "ChapterPicker-1.17.1.json",
+  "json_sha256": "c979677baaecaedfd5f13525208b26043d78d62e6acd7789b8d9fd3e38ea8583"
 }

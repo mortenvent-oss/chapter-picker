@@ -33,21 +33,21 @@ In a fight, hover your draw pile to see a short list of how likely each card is 
 
 On the act map, choose **Plan route**. Click a room, then another to extend or change the path. Skip ahead to connect rooms automatically. **Undo** reverses the last selection. **Set route** keeps the path and shares it with teammates in co-op. Choose **Edit route** to change it, **Cancel** to discard edits, or **Clear** to remove it. Setting a route leaves you in charge of moving on the map.
 
-## Teammate control in v1.17.0
+## Updates and teammate control in v1.17.1
 
-**Update and allow** gives every co-op host permission to play your cards, select enemy targets and end your turns in every run you join as a guest. This includes strangers and future runs after restarting. The choice stays on until you revoke it. **Update** alone keeps your existing permissions. Screen sharing is separate.
+When a new version is available, the main menu shows two shortcuts below **Pick unlocks (F8)**. Players installing v1.17.1 from an older version use the older updater one last time. The new shortcuts appear when the next update is available.
 
-- **Updating from v1.16.2** — Both players install the regular update. On the completion screen, the guest can choose **Update and allow** or **Close**. Closing keeps the current settings.
-- **Later updates** — The updater now offers **Update** and **Update and allow** together before installation. The second choice saves permission only after a successful install.
-- **Any time on the main menu** — Open **F8 → Settings → Teammate control**. **Allow all hosts** grants the same access. You can instead choose **Allow for one run** or, on Steam, **Remember next host** to allow only the next Steam host you join across future runs. Existing single-host permissions stay limited unless you choose the broader option.
-- **Turn off access** — Click **Stop** or press **F9** during the run, or choose **Revoke access** in Settings. Stop also clears future access. Already submitted moves still count. Leaving a run normally keeps persistent permission.
+- **Update** opens the standard installation window. It keeps existing permissions unchanged.
+- **Update and allow** opens a permission review. Confirming **Allow all hosts and update** grants every co-op host, including strangers, permission to play your cards, select enemy targets and end your turns in all future guest runs. This persists across restarts. Cancelling or failing to install grants nothing. The shortcut is hidden if all hosts already have access.
 
-When active, the guest sees **HOST CONTROL ON** with the host's name and retains their controls. The host chooses **Play for**, selects a card and picks an enemy if needed. **End teammate turn** ends only the guest's turn. The guest handles ally targeting, potions, follow-up choices, rewards and the map.
+You can also use **F8 → Settings → Teammate control** on the main menu without waiting for an update. Choose **Allow for one run**, **Remember next host** for one Steam host across runs, or **Allow all hosts** for any co-op host. Screen sharing has its own permission.
 
-Permissions are stored on this device. Steam permissions are saved per guest account. With Steam off, all-host access applies to the local game user data folder, including other people sharing that folder. There is no separate updater.
+### During combat
 
-Tested on game v0.115.0 with two local game copies. Live Steam multiplayer remains unverified.
+The host uses **Play for** on their own screen and picks a card and an enemy if needed. No screen stream is required. **End teammate turn** ends only the guest's turn. The guest handles ally targeting, potions, follow-up choices, rewards and the map.
 
-## Updates
+The guest keeps their own controls. **HOST CONTROL ON** shows the host's name. When the host plays a targeted card, the guest sees the card and the enemy. Click **Stop** or press **F9** to revoke access now and for future runs. Already submitted moves still count. Leaving a run normally keeps persistent permission.
 
-When a newer version is out, an "Update ready" button appears under "Pick unlocks (F8)" on the main menu. Nothing is installed until you press it. From version 1.8 the new version takes over right away, without restarting the game. While the main menu is open the mod now and then reads `latest.json` from this page on GitHub, and sends nothing about you or your game.
+To remove saved access from the main menu, choose **Revoke access** or **Forget host** in Settings. Steam permissions are saved per guest account on this device. With Steam off, all-host access applies to the local game user data folder, including other people sharing that folder.
+
+The updater checks `latest.json` on GitHub while the main menu is open. It verifies the downloads before installation. Tested on game v0.115.0 using two local copies with Steam disabled. Live Steam multiplayer remains unverified.
