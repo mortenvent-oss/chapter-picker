@@ -31,8 +31,28 @@ Whoever is being watched sees a bar with the watcher's name and a Stop button, a
 
 In a fight, hover your draw pile to see a short list of how likely each card is to come up in your next draw. Turn it off under Settings.
 
-On the act map, hover any room to plan a route to it; a line is drawn and a bar shows how many elites, shops, campfires and so on are on the way. Press **Pin route** to keep it and, in a co-op run, share it with your teammates, who see it in their own colour. **Clear** removes it.
+On the act map, choose **Plan route**. Click a room, then another to extend or change the path. Skip ahead to connect rooms automatically. **Undo** reverses the last selection. **Set route** keeps the path and shares it with teammates in co-op. Choose **Edit route** to change it, **Cancel** to discard edits, or **Clear** to remove it. Setting a route leaves you in charge of moving on the map.
+
+## Optional co-op control in v1.16.0
+
+**The standard download and in-game update leave control off.** A guest can give the host of their next co-op run permission to play cards, choose enemy targets and end their turns. Only enable this with a host you trust. Screen sharing has its own settings.
+
+1. Both players install v1.16.0. The host can use the standard update.
+2. On Windows, the guest closes the game, downloads the [optional co-op updater](https://github.com/mortenvent-oss/chapter-picker/raw/main/ChapterPicker-Coop-1.16.0.zip) and extracts it outside the game folder. It requires an existing Chapter Picker installation and PowerShell 7.
+3. The guest opens PowerShell 7 in the extracted folder containing `Update-ChapterPicker.ps1`. To grant permission with the update, replace the example game folder and run this command.
+
+```powershell
+.\Update-ChapterPicker.ps1 -GameRoot 'D:\Games\Slay the Spire 2' -AllowNextCoopHostToPlayMyCardsChooseTargetsAndEndMyTurns
+```
+
+The first co-op run you join as a guest within 24 hours uses this permission, including a resumed run. There is no second approval prompt. Before joining, you can cancel permission by running the same script without the long permission switch.
+
+- **Guest** — Look for **HOST CONTROL ON** and the host's name. You keep your own controls. Click **Stop** or press **F9** to revoke access immediately. Moves already submitted still count. Leaving the run also ends access.
+- **Host** — Choose **Play for** during the guest's turn. Select a card and, if needed, an enemy. **End teammate turn** ends only the guest's turn. The guest handles ally targeting, potions, follow-up choices, rewards and the map.
+
+Tested with two local game copies on v0.115.0. Steam multiplayer is still unverified.
 
 ## Updates
 
 When a newer version is out, an "Update ready" button appears under "Pick unlocks (F8)" on the main menu. Nothing is installed until you press it. From version 1.8 the new version takes over right away, without restarting the game. While the main menu is open the mod now and then reads `latest.json` from this page on GitHub, and sends nothing about you or your game.
+

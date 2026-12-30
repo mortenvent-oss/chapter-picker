@@ -1,9 +1,9 @@
 {
-  "version": "1.15.1",
+  "version": "1.16.0",
   "min_game_version": "0.115.0",
-  "notes": "- Fixed the route planner not working on the map\n- Watching: no more hang on \"Waiting for the picture\" - if a teammate's screen can't come through (often because they're on an older version), it now shows their cards and says so\n- A teammate with no name now shows as \"Your teammate\"",
-  "dll": "ChapterPicker-1.15.1.dll",
-  "dll_sha256": "824c9f25cae54ee6993749e845729374d0545d3b85254de69cda50d8dd097de1",
-  "json": "ChapterPicker-1.15.1.json",
-  "json_sha256": "7a5498c63b5cf6c992f3dfd6a267829a0617121a19fe136f5f537c050dc59be8"
+  "notes": "- Map: click rooms to build a path, then use Set route. Edit, undo or clear it any time.\n- Co-op: optional host control for one run. This update leaves it OFF. See the GitHub README for the separate guest opt-in and Stop controls.\n- Watching: improved fallback to cards if no picture arrives.",
+  "dll": "ChapterPicker-1.16.0.dll",
+  "dll_sha256": "4d7010a3c05e40c09eaac1cf76f5737ede8c214e834d4a26e874d334e3ab058a",
+  "json": "ChapterPicker-1.16.0.json",
+  "json_sha256": "f231edada2e7f0a651cacc4d6257f837cb1a2a84eefc26a2156d37d6e62f9020"
 }
