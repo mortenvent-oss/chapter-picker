@@ -1,9 +1,9 @@
 {
-  "version": "1.16.0",
+  "version": "1.16.1",
   "min_game_version": "0.115.0",
-  "notes": "- Map: click rooms to build a path, then use Set route. Edit, undo or clear it any time.\n- Co-op: optional host control for one run. This update leaves it OFF. See the GitHub README for the separate guest opt-in and Stop controls.\n- Watching: improved fallback to cards if no picture arrives.",
-  "dll": "ChapterPicker-1.16.0.dll",
-  "dll_sha256": "4d7010a3c05e40c09eaac1cf76f5737ede8c214e834d4a26e874d334e3ab058a",
-  "json": "ChapterPicker-1.16.0.json",
-  "json_sha256": "f231edada2e7f0a651cacc4d6257f837cb1a2a84eefc26a2156d37d6e62f9020"
+  "notes": "Optional teammate control is now built in. After updating, choose Allow for one run or simply close to leave it off. You can also use F8 > Settings on the main menu. No separate download needed.",
+  "dll": "ChapterPicker-1.16.1.dll",
+  "dll_sha256": "e7d0709171bba6447ef91b35edc11e6476ed43729686803a45f4c10669802735",
+  "json": "ChapterPicker-1.16.1.json",
+  "json_sha256": "3dae1ee37d0f456aee7d95be05ab97183238a7a7735fa5624a77d1ce1a90a400"
 }

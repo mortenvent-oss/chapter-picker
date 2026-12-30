@@ -1,0 +1,12 @@
+{
+  "id": "ChapterPicker",
+  "name": "Chapter Picker",
+  "author": "lauge",
+  "description": "Chapter Picker with route planning, screen sharing and optional teammate control. Allow the host to play cards and end turns for one guest run after updating or in F8 Settings. Off by default. Stop any time.",
+  "version": "v1.16.1",
+  "min_game_version": "0.115.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
