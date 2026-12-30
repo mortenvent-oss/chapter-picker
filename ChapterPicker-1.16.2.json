@@ -1,0 +1,12 @@
+{
+  "id": "ChapterPicker",
+  "name": "Chapter Picker",
+  "author": "lauge",
+  "description": "Chapter Picker with route planning, screen sharing and optional teammate control. Choose one run or remember one Steam host for future runs. Stop or F9 revokes control.",
+  "version": "v1.16.2",
+  "min_game_version": "0.115.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}

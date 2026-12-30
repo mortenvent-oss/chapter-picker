@@ -1,9 +1,9 @@
 {
-  "version": "1.16.1",
+  "version": "1.16.2",
   "min_game_version": "0.115.0",
-  "notes": "Optional teammate control is now built in. After updating, choose Allow for one run or simply close to leave it off. You can also use F8 > Settings on the main menu. No separate download needed.",
-  "dll": "ChapterPicker-1.16.1.dll",
-  "dll_sha256": "e7d0709171bba6447ef91b35edc11e6476ed43729686803a45f4c10669802735",
-  "json": "ChapterPicker-1.16.1.json",
-  "json_sha256": "3dae1ee37d0f456aee7d95be05ab97183238a7a7735fa5624a77d1ce1a90a400"
+  "notes": "Teammate control can now remember one Steam host across runs. Choose Remember next host here or in F8 Settings before joining them. Stop or F9 also forgets the host.",
+  "dll": "ChapterPicker-1.16.2.dll",
+  "dll_sha256": "e00785d2537f435afb576e454ffc582cb4bef1c3988afcc3444d3d5301702d62",
+  "json": "ChapterPicker-1.16.2.json",
+  "json_sha256": "7134a7f387636d990f9f86359dd25f058f426ba32aa95f702864c3fe4268e0c5"
 }

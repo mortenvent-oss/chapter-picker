@@ -33,19 +33,22 @@ In a fight, hover your draw pile to see a short list of how likely each card is 
 
 On the act map, choose **Plan route**. Click a room, then another to extend or change the path. Skip ahead to connect rooms automatically. **Undo** reverses the last selection. **Set route** keeps the path and shares it with teammates in co-op. Choose **Edit route** to change it, **Cancel** to discard edits, or **Clear** to remove it. Setting a route leaves you in charge of moving on the map.
 
-## Teammate control in v1.16.1
+## Teammate control in v1.16.2
 
-Both players can use the regular **Update** button. No separate updater is needed. Control starts off and screen sharing has its own settings.
+Both players can update from the main menu. The guest chooses who can play their cards, target enemies and end their turns. Control starts off. Screen sharing has its own settings.
 
-1. On the main menu, choose **Update 1.16.1 ready** and then **Update**. The host can close the finished update.
-2. If you want the host to play for you, choose **Allow for one run** on the completion screen. This lets the host play your cards, select enemy targets and end your turns in the next co-op run you join as a guest. Only grant it to a host you trust.
-3. You can also use **F8 → Settings → Teammate control** on the main menu, including after a restart or a manual install. Choose **Cancel permission** before joining to change your mind. Quitting the game clears an unused choice.
+To allow the same friend across runs, choose **Remember next host** on the update completion screen or under **F8 → Settings → Teammate control** on the main menu. Then **join that friend's run first**. The first Steam host you join as a guest gets access for that run and future runs they host, including after a restart. Choose this only for someone you trust.
 
-During a run, the guest sees **HOST CONTROL ON** with the host's name and keeps their own controls. Use **Stop** or **F9** to revoke access. Moves already submitted still count. Leaving the run ends access. To share another run, enable it again from the main menu.
+- **Allow for one run** grants access for the next guest run only. Existing one-run choices never become permanent.
+- **Cancel permission** cancels a pending choice before you join. Quitting the game also clears an unused choice.
+- **Forget host** in main-menu Settings removes a remembered host. To change hosts, forget the current one and choose again.
+- **Stop** or **F9** during a run immediately ends control and forgets the host. Already submitted moves still count. Leaving a run normally keeps a remembered host.
 
-The host chooses **Play for** during the guest's turn, then picks a card and an enemy if needed. **End teammate turn** ends only the guest's turn. The guest handles ally targeting, potions, follow-up choices, rewards and the map.
+When active, the guest sees **HOST CONTROL ON** with the host's name and retains their own controls. The host chooses **Play for**, then selects a card and an enemy if needed. **End teammate turn** ends only the guest's turn. The guest handles ally targeting, potions, follow-up choices, rewards and the map.
 
-Tested on game v0.115.0 with two local game copies. Steam multiplayer is still unverified.
+Remembered access is local to this device. Chapter Picker stores the two Steam account IDs in its user data folder. It remembers one host per guest account and ignores display names. Connections without a stable Steam identity support one run only.
+
+Tested on game v0.115.0 with two local game copies and simulated account identities. Live Steam multiplayer remains unverified.
 
 ## Updates
 
