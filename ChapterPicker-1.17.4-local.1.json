@@ -1,0 +1,12 @@
+{
+  "id": "ChapterPicker",
+  "name": "Chapter Picker",
+  "author": "lauge",
+  "description": "LOCAL HOTFIX TEST. Movable and resizable route planner, opt-in screen sharing with matching versions, separate optional Downfall Ascended installer. Teammate control requires separate permission. Stop or F9 revokes it.",
+  "version": "v1.17.4-local.1",
+  "min_game_version": "0.115.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
