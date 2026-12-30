@@ -2,7 +2,7 @@
   "id": "ChapterPicker",
   "name": "Chapter Picker",
   "author": "lauge",
-  "description": "Chapter Picker with optional co-op host assistance. Only the permission-granting installer enables playing your cards and ending turns for one co-op run. Stop any time.",
+  "description": "",
   "version": "v1.16.0",
   "min_game_version": "0.115.0",
   "has_pck": false,
