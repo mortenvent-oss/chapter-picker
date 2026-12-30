@@ -33,22 +33,20 @@ In a fight, hover your draw pile to see a short list of how likely each card is 
 
 On the act map, choose **Plan route**. Click a room, then another to extend or change the path. Skip ahead to connect rooms automatically. **Undo** reverses the last selection. **Set route** keeps the path and shares it with teammates in co-op. Choose **Edit route** to change it, **Cancel** to discard edits, or **Clear** to remove it. Setting a route leaves you in charge of moving on the map.
 
-## Teammate control in v1.16.2
+## Teammate control in v1.17.0
 
-Both players can update from the main menu. The guest chooses who can play their cards, target enemies and end their turns. Control starts off. Screen sharing has its own settings.
+**Update and allow** gives every co-op host permission to play your cards, select enemy targets and end your turns in every run you join as a guest. This includes strangers and future runs after restarting. The choice stays on until you revoke it. **Update** alone keeps your existing permissions. Screen sharing is separate.
 
-To allow the same friend across runs, choose **Remember next host** on the update completion screen or under **F8 → Settings → Teammate control** on the main menu. Then **join that friend's run first**. The first Steam host you join as a guest gets access for that run and future runs they host, including after a restart. Choose this only for someone you trust.
+- **Updating from v1.16.2** — Both players install the regular update. On the completion screen, the guest can choose **Update and allow** or **Close**. Closing keeps the current settings.
+- **Later updates** — The updater now offers **Update** and **Update and allow** together before installation. The second choice saves permission only after a successful install.
+- **Any time on the main menu** — Open **F8 → Settings → Teammate control**. **Allow all hosts** grants the same access. You can instead choose **Allow for one run** or, on Steam, **Remember next host** to allow only the next Steam host you join across future runs. Existing single-host permissions stay limited unless you choose the broader option.
+- **Turn off access** — Click **Stop** or press **F9** during the run, or choose **Revoke access** in Settings. Stop also clears future access. Already submitted moves still count. Leaving a run normally keeps persistent permission.
 
-- **Allow for one run** grants access for the next guest run only. Existing one-run choices never become permanent.
-- **Cancel permission** cancels a pending choice before you join. Quitting the game also clears an unused choice.
-- **Forget host** in main-menu Settings removes a remembered host. To change hosts, forget the current one and choose again.
-- **Stop** or **F9** during a run immediately ends control and forgets the host. Already submitted moves still count. Leaving a run normally keeps a remembered host.
+When active, the guest sees **HOST CONTROL ON** with the host's name and retains their controls. The host chooses **Play for**, selects a card and picks an enemy if needed. **End teammate turn** ends only the guest's turn. The guest handles ally targeting, potions, follow-up choices, rewards and the map.
 
-When active, the guest sees **HOST CONTROL ON** with the host's name and retains their own controls. The host chooses **Play for**, then selects a card and an enemy if needed. **End teammate turn** ends only the guest's turn. The guest handles ally targeting, potions, follow-up choices, rewards and the map.
+Permissions are stored on this device. Steam permissions are saved per guest account. With Steam off, all-host access applies to the local game user data folder, including other people sharing that folder. There is no separate updater.
 
-Remembered access is local to this device. Chapter Picker stores the two Steam account IDs in its user data folder. It remembers one host per guest account and ignores display names. Connections without a stable Steam identity support one run only.
-
-Tested on game v0.115.0 with two local game copies and simulated account identities. Live Steam multiplayer remains unverified.
+Tested on game v0.115.0 with two local game copies. Live Steam multiplayer remains unverified.
 
 ## Updates
 

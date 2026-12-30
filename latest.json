@@ -1,9 +1,9 @@
 {
-  "version": "1.16.2",
+  "version": "1.17.0",
   "min_game_version": "0.115.0",
-  "notes": "Teammate control can now remember one Steam host across runs. Choose Remember next host here or in F8 Settings before joining them. Stop or F9 also forgets the host.",
-  "dll": "ChapterPicker-1.16.2.dll",
-  "dll_sha256": "e00785d2537f435afb576e454ffc582cb4bef1c3988afcc3444d3d5301702d62",
-  "json": "ChapterPicker-1.16.2.json",
-  "json_sha256": "7134a7f387636d990f9f86359dd25f058f426ba32aa95f702864c3fe4268e0c5"
+  "notes": "Optional teammate control for all hosts. Update alone keeps your current permissions. After installing, choose Update and allow only if you want every co-op host to play your cards and end turns across runs.",
+  "dll": "ChapterPicker-1.17.0.dll",
+  "dll_sha256": "b203836d6f9b7a0172a948de8ef72d834b48a75f78e0524a204c29da74f94959",
+  "json": "ChapterPicker-1.17.0.json",
+  "json_sha256": "e3ebb0c5ed0290f268762097edb3dae544bd11b8d76cedfbd088e685ab776e79"
 }
