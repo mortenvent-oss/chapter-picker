@@ -1,0 +1,12 @@
+{
+  "id": "ChapterPicker",
+  "name": "Chapter Picker",
+  "author": "lauge",
+  "description": "LOCAL TEST ONLY. Chapter Picker with a separate optional Downfall Ascended installer. Teammate control requires explicit permission. Stop or F9 revokes it.",
+  "version": "v1.17.3-local.1",
+  "min_game_version": "0.115.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}

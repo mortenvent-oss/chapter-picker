@@ -1,0 +1,17 @@
+{
+  "id": "DownfallAscended",
+  "name": "Downfall Ascended + Watcher",
+  "author": "Local add-on",
+  "description": "Adds 144 Event cards to Ascended Expansion. All co-op players must use the same build and dependencies.",
+  "version": "1.0.1",
+  "min_game_version": "0.115.0",
+  "has_dll": true,
+  "has_pck": false,
+  "affects_gameplay": true,
+  "dependencies": [
+    { "id": "BaseLib", "min_version": "3.4.10" },
+    { "id": "CardAscension", "min_version": "0.3.0" },
+    { "id": "Downfall", "min_version": "0.1.29" },
+    { "id": "Watcher", "min_version": "1.5.18" }
+  ]
+}

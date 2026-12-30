@@ -1,9 +1,18 @@
 {
-  "version": "1.17.1",
+  "version": "1.17.3-local.1",
   "min_game_version": "0.115.0",
-  "notes": "",
-  "dll": "ChapterPicker-1.17.1.dll",
-  "dll_sha256": "741ac1dd2c04eb218b88b605147c1502f87419e18bc690981c31e020c259573a",
-  "json": "ChapterPicker-1.17.1.json",
-  "json_sha256": "c979677baaecaedfd5f13525208b26043d78d62e6acd7789b8d9fd3e38ea8583"
+  "notes": "Experimental preview (1.17.3-local.1): adds an independent, optional installer for Downfall Ascended 1.0.1 (144 gameplay cards). 88 isolated checks passed; live Steam co-op and production feed were not tested before publication. Requires installed, enabled BaseLib 3.4.10+, CardAscension 0.3.0+, Downfall 0.1.29+, Watcher 1.5.18+. No dependency downloads. All co-op players must agree and use matching versions. Existing teammate-control feature still requires explicit permission; updating or installing the add-on does not grant permission, and Stop/F9 revokes it. Restart after installation.",
+  "dll": "ChapterPicker-1.17.3-local.1.dll",
+  "dll_sha256": "a3689d13e732c4db9c6da5eae8c5fd88d14ae0ef86a946bb9e5d6aba5ec9c064",
+  "json": "ChapterPicker-1.17.3-local.1.json",
+  "json_sha256": "d22ba804ec2370eb3370713a17e523a45daa84584695a75a114a399db8a58781",
+  "downfall_ascended": {
+    "id": "DownfallAscended",
+    "version": "1.0.1",
+    "min_game_version": "0.115.0",
+    "dll": "DownfallAscended-1.0.1.dll",
+    "dll_sha256": "3a78609978ee0d693a8020339ec1f8dd8aa7ad23ebb21b3a1491a5d55f273d15",
+    "json": "DownfallAscended-1.0.1.json",
+    "json_sha256": "39f05d426d4ac40004407af11ee0c0bc4a64d3f279b096020bbddd844822707d"
+  }
 }
