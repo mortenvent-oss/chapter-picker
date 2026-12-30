@@ -1,7 +1,7 @@
 {
   "version": "1.17.1",
   "min_game_version": "0.115.0",
-  "notes": "Main-menu update shortcuts and clearer teammate action notices. Full details on GitHub.",
+  "notes": "",
   "dll": "ChapterPicker-1.17.1.dll",
   "dll_sha256": "741ac1dd2c04eb218b88b605147c1502f87419e18bc690981c31e020c259573a",
   "json": "ChapterPicker-1.17.1.json",
