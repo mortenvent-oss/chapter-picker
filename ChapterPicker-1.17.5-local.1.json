@@ -1,0 +1,12 @@
+{
+  "id": "ChapterPicker",
+  "name": "Chapter Picker",
+  "author": "lauge",
+  "description": "LOCAL TEST. Chapter and act selection, optional Downfall Ascended installer and opt-in screen sharing. Teammate control requires separate permission. Stop or F9 revokes it.",
+  "version": "v1.17.5-local.1",
+  "min_game_version": "0.115.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}

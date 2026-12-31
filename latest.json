@@ -1,11 +1,11 @@
 {
-  "version": "1.17.4-local.1",
+  "version": "1.17.5-local.1",
   "min_game_version": "0.115.0",
-  "notes": "Experimental hotfix 1.17.4-local.1. Replaces the Direct3D 12 capture path that crashed in an isolated reproduction. Screen sharing is limited to 512x320 at 5 FPS; every session requires confirmation, with a visible Stop control. Both peers need matching screen protocol 4 and must update and restart. Route planner: drag dotted header, resize gold corner, saved layout and Reset layout. Existing opt-in teammate assistance remains separate and revocable with Stop/F9. Downfall Ascended 1.0.1 remains a separate optional 144-card mod; requires installed, enabled BaseLib 3.4.10+, CardAscension 0.3.0+, Downfall 0.1.29+, Watcher 1.5.18+. Match co-op mods. 166 isolated checks passed; exact cause on the reported friend's PC and live Steam co-op remain unverified.",
-  "dll": "ChapterPicker-1.17.4-local.1.dll",
-  "dll_sha256": "2f79fb3d0481f73e71ad7ef77262a68b2aede9251ace1edb30fe7c0233f4a489",
-  "json": "ChapterPicker-1.17.4-local.1.json",
-  "json_sha256": "8439355f81018d51f6ed68390eac08141d204e0439e35b98382b7d6c0246bd88",
+  "notes": "Experimental hotfix 1.17.5-local.1: removes the map route planner and multiplayer route sharing. Chapter and act selection are unchanged. Existing layout preferences are preserved. Retains the 1.17.4 screen-sharing crash fix with explicit confirmation, visible Stop and matching protocol 4. Teammate assistance remains separately opt-in and revocable with Stop/F9. Optional Downfall Ascended 1.0.1 (144 cards) remains unchanged; requires enabled BaseLib 3.4.10+, CardAscension 0.3.0+, Downfall 0.1.29+, Watcher 1.5.18+. 136 isolated checks passed; live Steam co-op remains unverified. All co-op peers should update and restart with matching mods.",
+  "dll": "ChapterPicker-1.17.5-local.1.dll",
+  "dll_sha256": "f1c0de8f62929fd4ea90a97e48bd16beea7a1d443fb4f5164e36154574c6d1e4",
+  "json": "ChapterPicker-1.17.5-local.1.json",
+  "json_sha256": "7dfb1568eb2bf25f100c95cfaba20a7445dbc60c526571cf8a73cfb65c03de65",
   "downfall_ascended": {
     "id": "DownfallAscended",
     "version": "1.0.1",
